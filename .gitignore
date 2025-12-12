@@ -1,0 +1,22 @@
+# Python env
+.venv/
+env/
+venv/
+
+# Node
+frontend/node_modules/
+node_modules/
+
+# Build / dist / exe
+dist/
+build/
+*.exe
+*.spec
+
+# Runtime data
+sessions/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
